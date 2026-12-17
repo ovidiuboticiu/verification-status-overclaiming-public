@@ -1,6 +1,6 @@
 # AI assistance disclosure
 
-This project was developed with **substantial AI assistance**.
+Independent research, assisted by AI: the question, design, decisions, runs and interpretation belong to the author.
 
 AI tools, including OpenAI ChatGPT, were used for tasks including methodological discussion, protocol-design assistance, coding and code review, analysis checks, adversarial critique, and documentation.
 
@@ -16,3 +16,5 @@ The human author retained responsibility for:
 - deciding what claims and artifacts should be published.
 
 The reported behavioral observations and numerical results derive from the executed frozen protocols, model outputs, and recomputation tools, not from AI-generated substitute data. AI is not listed as an author.
+
+*Wording about AI assistance revised on 17 December 2026; the facts described are unchanged.*
